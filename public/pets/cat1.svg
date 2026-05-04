@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <ellipse cx="300" cy="450" rx="180" ry="100" fill="#F5DEB3"/>
+  <circle cx="300" cy="250" r="150" fill="#F5DEB3"/>
+  <ellipse cx="180" cy="120" rx="40" ry="80" fill="#F5DEB3"/>
+  <ellipse cx="180" cy="120" rx="25" ry="55" fill="#FFB6C1"/>
+  <ellipse cx="420" cy="120" rx="40" ry="80" fill="#F5DEB3"/>
+  <ellipse cx="420" cy="120" rx="25" ry="55" fill="#FFB6C1"/>
+  <ellipse cx="240" cy="230" rx="30" ry="35" fill="white"/>
+  <ellipse cx="360" cy="230" rx="30" ry="35" fill="white"/>
+  <circle cx="245" cy="235" r="18" fill="#333"/>
+  <circle cx="365" cy="235" r="18" fill="#333"/>
+  <circle cx="250" cy="230" r="6" fill="white"/>
+  <circle cx="370" cy="230" r="6" fill="white"/>
+  <ellipse cx="300" cy="280" rx="25" ry="15" fill="#FFB6C1"/>
+  <line x1="270" y1="295" x2="230" y2="300" stroke="#333" stroke-width="2"/>
+  <line x1="270" y1="305" x2="230" y2="315" stroke="#333" stroke-width="2"/>
+  <line x1="330" y1="295" x2="370" y2="300" stroke="#333" stroke-width="2"/>
+  <line x1="330" y1="305" x2="370" y2="315" stroke="#333" stroke-width="2"/>
+  <ellipse cx="230" cy="260" rx="20" ry="12" fill="#FFB6C1" opacity="0.5"/>
+  <ellipse cx="370" cy="260" rx="20" ry="12" fill="#FFB6C1" opacity="0.5"/>
+  <path d="M250 350 Q300 380 350 350" stroke="#333" stroke-width="2" fill="none"/>
+</svg>
